@@ -1,4 +1,3 @@
-1. Google Sheet > Apps Script : coller apps-script/Code.gs, déployer en Application Web, copier l'URL dans config.js (sheetUrl).
-2. Remplir config.js (numéros WhatsApp, liens des cellules, adresse, liens Drive, code PIN).
-3. Pousser le dossier sur GitHub, activer GitHub Pages (HTTPS requis pour l'installation).
-Annonces : ajouter une ligne dans la feuille "Annonces" (id, titre, texte). Projets : feuille "Projets" (titre, description, objectif).
+1. Apps Script : remplacer par apps-script/Code.gs, puis Déployer > Gérer les déploiements > Modifier > Nouvelle version.
+2. Feuille "Annonces" (id, titre, texte, image) : la dernière ligne s'affiche en pop-up. Feuille "Saviez" (titre, texte) : rubrique Le saviez-vous. Feuille "Projets" (titre, description, objectif).
+3. config.js : numéro de Waldimir, liens Drive, code PIN. Pousser sur GitHub Pages (HTTPS).

@@ -1,22 +1,32 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>EEAM Kenitra</title>
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#b22234">
-<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
-<header><img src="assets/logo.jpg" alt="Logo EEAM Kenitra"><div><b>EEAM Kenitra</b><small>Bâtir l'Homme</small></div>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>EEAM Kenitra · Application de la paroisse</title>
+<meta name="description" content="Programme, cellules, commissions et contacts de l'Église Évangélique au Maroc, paroisse de Kénitra.">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#5c0f1f">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,600&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#accueil" class="brand"><img src="assets/logo.jpg" alt="Logo EEAM Kenitra"><span>EEAM Kenitra</span></a>
+<nav><a href="#programme">Programme</a><a href="#cellules">Cellules</a><a href="#commissions">Commissions</a><a href="#contact">Écrire</a><a href="#cp">Contacts</a></nav>
 <button id="install" hidden>Installer</button></header>
-<div id="news" hidden></div>
+<section id="accueil" class="hero"><div class="in">
+<p class="kick">Église Évangélique au Maroc · Paroisse de Kénitra</p>
+<h1>Bâtir l'Homme</h1><p class="lead">Vision 2026-2027 : conscients de notre identité, manifestons le caractère de Christ et jouissons de notre héritage.</p>
+<div class="car" id="car"><div id="track"></div><button class="nv" id="pv" aria-label="Précédent">‹</button><button class="nv r" id="nx" aria-label="Suivant">›</button></div><div id="dots"></div>
+<div class="cta"><button class="big" data-f="priere">Sujet de prière</button><button class="big alt" data-f="don">Faire un don</button></div></div></section>
 <main>
-<section class="hero"><div id="slides"></div><div id="dots"></div></section>
-<section class="cta"><button class="big" data-f="priere">Sujet de prière</button><button class="big alt" data-f="don">Faire un don</button></section>
-<section><h2>Programme de la semaine</h2><div id="week"></div></section>
-<section><h2>Rythme du mois</h2><ul class="plain" id="month"></ul></section>
-<section><h2>Pasteur</h2><p>Entretiens le samedi avec Pasteur Papy.</p><a class="btn" id="pastor" target="_blank" rel="noopener">Demander un entretien sur WhatsApp</a></section>
+<section id="programme"><h2>Programme de la semaine</h2><div id="week" class="cards"></div>
+<h3>Rythme du mois</h3><ul id="month" class="tl"></ul>
+<div class="box"><b>Entretien avec Pasteur Papy</b><p>Les samedis à partir de 11h.</p><a class="btn" id="pastor" target="_blank" rel="noopener">Écrire au pasteur sur WhatsApp</a></div></section>
+<section id="saviez"><h2>Le saviez-vous ?</h2><div id="sv" class="cards"></div></section>
+<section id="cellules"><h2>Cellules d'étude biblique</h2><p>Mercredis, 19h–20h30. Rejoignez le groupe WhatsApp de votre quartier en un clic.</p><div id="cells" class="cards"></div></section>
+<section id="commissions"><h2>Commissions de l'église</h2><p>Choisissez une commission : vous êtes mis en relation avec son mentor.</p><div id="coms" class="cards"></div></section>
 <section id="projects"><h2>Projets de l'église</h2><div id="proj"></div></section>
-<section><h2>Écrire à l'église</h2><div class="grid" id="g1"></div></section>
-<section><h2>Me joindre à la vie de l'église</h2><div class="grid" id="g2"></div></section>
-<section><h2>Demandes</h2><div class="grid" id="g3"></div></section>
-<section><h2>Comité Pastoral</h2><div id="cp" class="cp"></div><p id="addr"></p></section>
+<section id="contact"><h2>Écrire à l'église</h2><div class="grid" id="g1"></div><h3>Rejoindre</h3><div class="grid" id="g2"></div><h3>Demandes</h3><div class="grid" id="g3"></div></section>
+<section id="cp"><h2>Comité Pastoral</h2><div id="cpl" class="cards"></div></section>
+<section><h2>Retrouvez-nous</h2><p id="addr"></p><a class="btn" id="maps" target="_blank" rel="noopener">Ouvrir l'itinéraire</a> <a class="btn" id="fb" target="_blank" rel="noopener">Facebook</a> <a class="btn" id="yt" target="_blank" rel="noopener">YouTube</a></section>
 <section><h2>Espace modérateurs et prédicateurs</h2><button class="btn" id="space">Accéder</button><div id="spaceBox" hidden></div></section>
 </main>
+<footer><img src="assets/logo.jpg" alt=""><p>Église Évangélique au Maroc · Paroisse de Kénitra</p></footer>
 <dialog id="dlg"><form method="dialog" id="frm"></form></dialog>
+<dialog id="pop"><div id="popc"></div><button type="button" id="popx" class="big">Fermer</button></dialog>
 <script src="config.js"></script><script src="app.js"></script></body></html>
