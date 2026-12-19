@@ -7,7 +7,7 @@ const PER={
  shammah:{n:"Sr. Shammah Faleu",t:T("0642869360")},
  mawouena:{n:"Fr. Mawouéna Fongbedji",t:T("0681768440")},
  heliode:{n:"Sr. Héliode Louzolo",t:T("0649936096")},
- waldimir:{n:"Fr. Waldimir Lima",t:""} // numéro à renseigner
+ waldimir:{n:"Fr. Waldimyr Lima",t:"0604303776"} // numéro à renseigner
 };
 window.CFG={
  sheetUrl:"https://script.google.com/macros/s/AKfycbzpgv4Ho90g177UbzIU_cY3wwA6jQsXMcRFA3gsykHBE4_USybgGrV92S4Beqmq54gN/exec",
